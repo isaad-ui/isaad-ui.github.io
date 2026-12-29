@@ -178,3 +178,42 @@ section { padding-block: 120px; }
 .menu-close i { position: absolute; left: 7px; top: 21px; width: 30px; height: 2px; background: currentColor; transform: rotate(45deg); }
 .menu-close i + i { transform: rotate(-45deg); }
 html:has(.menu[open]) { overflow: hidden; }
+
+/* Between the two designs there isn't room for the decorations beside the hero text */
+@media (max-width: 1339px) {
+  .hero .dots--a, .hero .zig, .hero .steps:not(.steps--b), .rings i + i { display: none; }
+  .rings { transform: translateX(-56px); }
+  .strip { column-gap: 20px; }
+  .strip li { gap: 21px; }
+}
+
+/* Tablet and mobile */
+@media (max-width: 1099px) {
+  :root { --hero-title: var(--lime); --pad: 48px; }
+
+  .hero { background: linear-gradient(var(--lime) 0 0) bottom / 100% 266px no-repeat var(--blue); }
+  .topbar { height: 82px; padding-top: 2px; justify-content: space-between; }
+  .topbar .logo { font-size: 24px; }
+  .nav, .resume, .rail, .hero .dots--b, .hero .steps { display: none; }
+  .burger { margin: 0; color: var(--lime); }
+  .burger { gap: 8px; }
+  .burger i { width: 26px; }
+  .burger i + i { width: 18px; }
+  .hero-main { height: auto; padding-top: 14px; padding-bottom: 50px; }
+  .lead { max-width: 560px; }
+  .photo { position: relative; top: auto; right: auto; width: min(100% - 72px, 380px); height: auto; aspect-ratio: 270 / 320; margin: 48px auto 0; }
+  .photo::before { inset: 24px -24px -24px 24px; }
+  .note { margin-top: 54px; color: var(--blue); line-height: 22px; text-align: center; }
+  .rings { transform: none; }
+  .rings i { left: -250px; top: auto; bottom: 166px; width: 300px; height: 300px; }
+  .hero .zig { display: block; right: 24px; bottom: 184px; top: auto; z-index: 2; color: var(--blue); }
+
+  section, .skills { padding-block: 80px; }
+  .about .wrap { grid-template-columns: 1fr; gap: 30px; }
+  .about h2 { max-width: none; }
+  .about-copy { padding-top: 0; }
+  .contact h2 { font-size: 60px; line-height: 62px; }
+  .thumb { height: 260px; padding: 28px 32px 0; }
+  .skill-grid { grid-template-columns: 1fr 1fr; }
+  .jobs li { grid-template-columns: 130px 1fr 1.4fr; }
+}
