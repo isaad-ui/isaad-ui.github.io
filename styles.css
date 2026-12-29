@@ -57,3 +57,11 @@ h2 em { font-style: normal; color: var(--blue); }
   .link:hover span, .btn:hover span { transform: translateX(4px); }
   .nav a:hover, .footer nav a:hover, .resume:hover, .jobs a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
 }
+
+/* Figma sets text slightly lower in its line box than browsers do; these offsets line it up */
+h1, h2, h3, .lead, .note, .intro, .org, .what { position: relative; }
+h1, h2 { top: .165em; }
+h3 { top: .2em; }
+.card h3 { top: .115em; }
+.lead, .note, .org, .what { top: 4px; }
+.intro { top: 3px; }
