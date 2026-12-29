@@ -90,3 +90,14 @@ h1 span { color: #fff; }
 .photo::before { content: ""; position: absolute; inset: 40px -40px -40px 40px; border: 2px solid #fff; }
 .photo-inner { position: relative; height: 100%; background: var(--photo); overflow: hidden; }
 .photo-inner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+.rings i { position: absolute; left: -540px; top: 300px; width: 620px; height: 620px; border: 1.2px solid #fff; border-radius: 50%; }
+.rings i + i { left: -320px; top: 430px; width: 380px; height: 380px; }
+.hero .dots--a { --cols: 10; --rows: 8; right: calc(var(--pad) + 540px); top: -6px; opacity: .45; }
+.hero .dots--b { --cols: 7; --rows: 9; right: calc(var(--pad) - 16px); top: 296px; color: var(--blue); opacity: .55; }
+.hero .zig { right: calc(var(--pad) + 636px); top: 216px; color: var(--lime); }
+.hero .steps { right: calc(var(--pad) + 565px); top: 396px; color: var(--lime); }
+.hero .steps--b { right: calc(var(--pad) - 5px); top: 96px; color: var(--blue); }
+.rail { position: absolute; right: calc(var(--pad) - 32px); top: 472px; display: grid; justify-items: center; width: 14px; color: var(--blue); }
+.rail i { width: 7px; height: 7px; margin-bottom: 19px; background: currentColor; transform: rotate(45deg); }
+.rail i:first-child { width: 14px; height: 14px; margin-bottom: 19.5px; background: none; border: 1.5px solid; transform: none; }
