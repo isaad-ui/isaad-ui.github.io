@@ -134,3 +134,13 @@ section { padding-block: 120px; }
 .desc { margin-top: 15px; color: var(--muted); line-height: 25px; letter-spacing: -.0015em; }
 .card-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 16px; margin-top: auto; padding-top: 18px; font-size: 15px; line-height: 25px; }
 .tech { font: 500 12px/25px var(--mono); letter-spacing: .058em; }
+
+.skills { padding-bottom: 115px; background: var(--blue); color: #fff; }
+.skills h2 { color: var(--lime); }
+.skills .intro { max-width: 540px; margin-top: 30px; font-size: 18px; line-height: 29px; opacity: .8; }
+.skill-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 57px; }
+.skill-grid > div { border-top: 2px solid var(--lime); }
+.skill-grid h3 { margin: 24px 0 10px; font-size: 20px; line-height: 1; font-weight: 600; letter-spacing: -.015em; }
+.skill-grid li { line-height: 35px; opacity: .75; }
+.skills .dots { --cols: 9; --rows: 6; right: calc(var(--pad) + 34px); top: -24px; opacity: .35; }
+.skills .steps { right: calc(var(--pad) + 25px); top: 140px; color: var(--lime); }
