@@ -32,3 +32,19 @@ main:focus { outline: none; }
 .wrap { position: relative; padding-inline: var(--pad); }
 .skip { position: absolute; left: 16px; top: -80px; z-index: 5; padding: 12px 20px; background: #fff; color: var(--blue); font-weight: 700; }
 .skip:focus { top: 16px; }
+
+/* Shared pieces */
+.logo { font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: -.025em; color: var(--lime); }
+.tag { width: fit-content; padding: 8px 12px; background: var(--lime); color: var(--blue); font: 500 12px/12px var(--mono); letter-spacing: .07em; margin-right: auto; }
+.tag--blue { background: var(--blue); color: var(--lime); font-weight: 400; letter-spacing: .078em; }
+h2 { margin-top: 16px; font-size: 52px; line-height: 58px; font-weight: 700; letter-spacing: -.031em; text-wrap: pretty; }
+h2 em { font-style: normal; color: var(--blue); }
+.buttons { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; }
+.btn { padding: 0 28px; font-size: 15px; font-weight: 700; line-height: 52px; white-space: nowrap; transition: background-color .2s, color .2s; }
+.btn--lime { background: var(--lime); color: var(--blue); }
+.btn--blue { background: var(--blue); color: #fff; }
+.btn--line { border: 1.5px solid; }
+.link { font-weight: 700; color: var(--blue); white-space: nowrap; }
+.link span, .btn span { display: inline-block; transition: transform .2s; }
+.deco { position: absolute; fill: none; stroke: currentColor; stroke-width: 2; pointer-events: none; }
+.dots { --step: 14px; position: absolute; width: calc(var(--cols) * var(--step)); height: calc(var(--rows) * var(--step)); background: radial-gradient(circle at 1.6px 1.6px, currentColor 1.3px, transparent 1.9px) 0 0 / var(--step) var(--step); pointer-events: none; }
