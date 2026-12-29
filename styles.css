@@ -2,3 +2,18 @@
 @font-face { font-family: "DM Sans"; src: url(assets/fonts/dm-sans.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: "DM Sans"; src: url(assets/fonts/dm-sans-arrow.woff2) format("woff2"); font-weight: 400 700; font-display: swap; unicode-range: U+2192; }
 @font-face { font-family: "JetBrains Mono"; src: url(assets/fonts/jetbrains-mono.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --blue: #3e2fd1;
+  --blue-deep: #2c20a6;
+  --lime: #ccf381;
+  --ink: #15123d;
+  --muted: #5d5a75;
+  --mist: #f5f4ff;
+  --rule: #e5e3f4;
+  --photo: #b7bed6;
+  --hero-title: #000; /* the desktop design uses black; mobile uses lime */
+  --pad: max(48px, calc((100% - 1200px) / 2));
+  --display: Sora, system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
