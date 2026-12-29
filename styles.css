@@ -101,3 +101,17 @@ h1 span { color: #fff; }
 .rail { position: absolute; right: calc(var(--pad) - 32px); top: 472px; display: grid; justify-items: center; width: 14px; color: var(--blue); }
 .rail i { width: 7px; height: 7px; margin-bottom: 19px; background: currentColor; transform: rotate(45deg); }
 .rail i:first-child { width: 14px; height: 14px; margin-bottom: 19.5px; background: none; border: 1.5px solid; transform: none; }
+
+.strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 29.5px; padding: 19px 24px; background: var(--blue-deep); color: #fff; font-size: 20px; font-weight: 600; line-height: 39px; letter-spacing: -.013em; }
+.strip li { display: flex; align-items: center; gap: 30.5px; }
+.strip li:not(:last-child)::after { content: ""; width: 7px; height: 7px; background: var(--lime); transform: rotate(45deg); }
+
+/* Sections */
+section { padding-block: 120px; }
+.about .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; }
+.about h2 { max-width: 450px; }
+.about-copy { padding-top: 50px; color: var(--muted); font-size: 17px; line-height: 28px; letter-spacing: -.0015em; }
+.about-copy p + p { margin-top: 24px; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; font-size: 14px; font-weight: 500; line-height: 20px; }
+.stats strong { display: block; color: var(--blue); font-size: 48px; line-height: 1; letter-spacing: -.038em; padding-top: .167em; }
+.stats strong::after { content: ""; display: block; width: 40px; height: 6px; margin: 16px 0 8px; background: var(--lime); }
