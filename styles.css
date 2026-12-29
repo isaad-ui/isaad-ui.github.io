@@ -217,3 +217,86 @@ html:has(.menu[open]) { overflow: hidden; }
   .skill-grid { grid-template-columns: 1fr 1fr; }
   .jobs li { grid-template-columns: 130px 1fr 1.4fr; }
 }
+
+@media (max-width: 760px) {
+  :root { --pad: 24px; }
+
+  .eyebrow { height: 27px; gap: 8px; padding: 0 10px; font-size: 9.5px; letter-spacing: .057em; }
+  .eyebrow::before { width: 6px; height: 6px; }
+  h1 { margin-top: 9px; font-size: 50px; }
+  .lead { margin-top: 25px; font-size: 16px; line-height: 25px; }
+  .hero .buttons { margin-top: 30px; gap: 10px; }
+  .hero .btn { padding-inline: 18px; }
+  .photo { max-width: 340px; }
+  .hero .dots--a { --step: 12px; --cols: 8; --rows: 6; display: block; right: 44px; top: 394px; z-index: 0; }
+  .photo { z-index: 1; }
+
+  .strip { gap: 0 14px; padding: 15px 24px; font-size: 15px; line-height: 29px; }
+  .strip li { gap: 16px; }
+  .strip li:not(:last-child)::after { width: 6px; height: 6px; }
+
+  section, .skills { padding-block: 64px; }
+  .tag { padding: 7px 10px; font-size: 11px; line-height: 11px; }
+  h2 { font-size: 34px; line-height: 39px; }
+  .about h2 { margin-top: 22px; }
+  .about-copy { font-size: 16px; line-height: 26px; }
+  .about-copy p + p { margin-top: 28px; }
+  .stats { gap: 16px; margin-top: 38px; font-size: 13px; line-height: 17px; }
+  .stats strong { font-size: 34px; }
+  .stats strong::after { width: 28px; height: 5px; margin: 12px 0 6px; }
+
+  .work .wrap { display: flex; flex-direction: column; }
+  .work-head { display: contents; }
+  .work-head h2 { margin-bottom: 35px; }
+  .all { order: 1; margin-top: 18px; font-size: 15px; }
+  .cards { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  /* One column: keep the panels alternating */
+  .card:nth-child(3) { --panel: var(--blue); }
+  .card:nth-child(4) { --panel: var(--lime); }
+  .thumb { height: 210px; padding: 24px 28px 0; }
+  .card-body { padding: 24px 20px 20px; }
+  .card h3 { margin: 10px -14px 0 0; font-size: 22px; }
+  .desc { margin-top: 11px; font-size: 15px; line-height: 23px; }
+  .card-foot { padding-top: 12px; }
+  .card-foot .tech { flex-basis: 100%; }
+
+  .skills { padding-bottom: 60px; }
+  .skills h2 { margin-top: 24px; }
+  .skills .intro { margin-top: 33px; font-size: 16px; line-height: 26px; }
+  .skill-grid { gap: 23px 20px; margin-top: 30px; }
+  .skill-grid h3 { margin: 16px 0 8px; font-size: 17px; }
+  .skill-grid li { font-size: 14px; line-height: 28px; }
+  .skills .dots { --step: 12px; --cols: 6; --rows: 5; right: 38px; top: -16px; }
+  .skills .steps { display: none; }
+
+  .experience h2 { margin-top: 12px; }
+  .jobs { margin-top: 52px; border: 0; }
+  .jobs li, .jobs li:first-child { display: block; min-height: 0; padding: 24px 0 26px; }
+  .jobs li:first-child { padding-top: 0; }
+  .jobs h3 { margin-top: 9px; font-size: 20px; }
+  .org { margin-top: 12px; font-size: 14px; }
+  .what { margin-top: 7px; font-size: 15px; line-height: 24px; }
+
+  .contact h2 { max-width: 300px; margin-top: 15px; font-size: 44px; line-height: 44px; }
+  .contact .intro { margin-top: 26px; font-size: 16px; line-height: 26px; }
+  .contact .buttons { flex-direction: column; align-items: stretch; gap: 12px; margin-top: 33px; text-align: center; }
+  .contact .dots { --step: 12px; --cols: 7; --rows: 5; right: 36px; top: -24px; }
+  .contact .steps { right: 29px; top: 76px; }
+  .contact .zig { display: none; }
+
+  .footer .wrap { flex-direction: column; justify-content: flex-start; gap: 22px; padding-block: 36px; }
+  .footer .logo { font-size: 24px; }
+  .footer nav { order: 1; gap: 22px; font-size: 14px; }
+  .footer p { order: 2; font-size: 12px; opacity: .65; }
+}
+
+@media (max-width: 359px) {
+  .eyebrow { letter-spacing: 0; font-size: 9px; }
+  h1 { font-size: 44px; }
+  .hero .dots--a { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
