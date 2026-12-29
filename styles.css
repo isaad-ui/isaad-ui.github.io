@@ -65,3 +65,14 @@ h3 { top: .2em; }
 .card h3 { top: .115em; }
 .lead, .note, .org, .what { top: 4px; }
 .intro { top: 3px; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; background: linear-gradient(var(--lime) 0 0) right / calc(max(48px, (100% - 1200px) / 2) + 320px) 100% no-repeat var(--blue); color: #fff; }
+.topbar { display: flex; align-items: center; height: 124px; z-index: 1; }
+.nav { display: flex; gap: 40px; margin-left: auto; margin-right: 160px; font-size: 15px; font-weight: 500; }
+.nav a { opacity: .85; }
+.nav a:hover { opacity: 1; }
+.resume { width: 210px; color: var(--blue); font: 500 12px/20px var(--mono); letter-spacing: .08em; }
+.burger { display: grid; justify-items: end; align-content: center; gap: 10px; width: 44px; height: 44px; margin: 0 0 0 -14px; color: var(--blue); }
+.burger i { width: 30px; height: 2px; background: currentColor; }
+.burger i + i { width: 20px; }
