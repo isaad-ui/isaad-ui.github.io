@@ -76,3 +76,17 @@ h3 { top: .2em; }
 .burger { display: grid; justify-items: end; align-content: center; gap: 10px; width: 44px; height: 44px; margin: 0 0 0 -14px; color: var(--blue); }
 .burger i { width: 30px; height: 2px; background: currentColor; }
 .burger i + i { width: 20px; }
+
+.hero-main { height: 703px; padding-top: 40px; }
+.eyebrow { display: flex; align-items: center; gap: 10px; width: fit-content; height: 34px; padding: 0 15px 0 14px; border: 1px solid; color: var(--lime); font: 400 12px/1 var(--mono); letter-spacing: .078em; white-space: nowrap; }
+.eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+h1 { margin-top: 5px; font-size: 80px; line-height: 1; font-weight: 700; letter-spacing: -.031em; color: var(--hero-title); }
+h1 span { color: #fff; }
+.lead { max-width: 500px; margin-top: 37px; font-size: 22px; line-height: 33px; }
+.hero .buttons { margin-top: 39px; }
+.note { margin-top: 38px; color: var(--lime); font-size: 15px; line-height: 23px; }
+
+.photo { position: absolute; top: 42px; right: calc(var(--pad) + 108px); width: 380px; height: 460px; }
+.photo::before { content: ""; position: absolute; inset: 40px -40px -40px 40px; border: 2px solid #fff; }
+.photo-inner { position: relative; height: 100%; background: var(--photo); overflow: hidden; }
+.photo-inner img { display: block; width: 100%; height: 100%; object-fit: cover; }
