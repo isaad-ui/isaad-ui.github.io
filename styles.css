@@ -144,3 +144,27 @@ section { padding-block: 120px; }
 .skill-grid li { line-height: 35px; opacity: .75; }
 .skills .dots { --cols: 9; --rows: 6; right: calc(var(--pad) + 34px); top: -24px; opacity: .35; }
 .skills .steps { right: calc(var(--pad) + 25px); top: 140px; color: var(--lime); }
+
+.jobs { margin-top: 60px; border-top: 1px solid var(--rule); }
+.jobs li { display: grid; grid-template-columns: 224fr 384fr 544fr; gap: 24px; align-items: start; min-height: 119px; padding-block: 32px; border-bottom: 1px solid var(--rule); }
+.jobs li:first-child { min-height: 120px; }
+.jobs h3 { font-size: 22px; line-height: 20px; font-weight: 600; letter-spacing: -.0155em; }
+.org { margin-top: 10px; color: var(--muted); font-size: 15px; line-height: 23px; }
+.what { margin-top: -3px; color: var(--muted); line-height: 26px; }
+.experience .jobs .tag { letter-spacing: .055em; }
+
+.contact { background: var(--lime); }
+.contact h2 { max-width: 830px; margin-top: 20px; font-size: 76px; line-height: 79px; letter-spacing: -.0355em; color: var(--blue); }
+.contact .intro { max-width: 620px; margin-top: 41px; font-size: 19px; line-height: 30px; }
+.contact .buttons { margin-top: 47px; }
+.contact .btn--line { color: var(--blue); }
+.contact .deco, .contact .dots { color: var(--blue); }
+.contact .dots { --cols: 10; --rows: 7; right: calc(var(--pad) + 120px); top: -20px; opacity: .5; }
+.contact .steps { right: calc(var(--pad) + 85px); top: 210px; }
+.contact .zig { right: calc(var(--pad) + 296px); top: 300px; }
+
+.footer { background: var(--blue); color: #fff; }
+.footer .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 113px; }
+.footer .logo { font-size: 26px; }
+.footer p { font-size: 14px; opacity: .7; }
+.footer nav { display: flex; gap: 28px; font-size: 15px; font-weight: 500; }
