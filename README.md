@@ -23,3 +23,18 @@ Plain HTML, CSS and JavaScript, with no framework and no build step. The layout 
 | `styles.css` | Colours, layout and the tablet and mobile versions |
 | `script.js` | Opens and closes the menu |
 | `assets/` | Photo, project screenshots, icon and fonts |
+
+## Run it locally
+
+```bash
+git clone https://github.com/isaad-ui/isaad-ui.github.io.git
+cd isaad-ui.github.io
+```
+
+Then open `index.html` in a browser. There is nothing to install.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/issaka-sa-ad-timbilla/) · [Email](mailto:issakasaad123@gmail.com)
+
+Fonts: Sora, DM Sans and JetBrains Mono, from Google Fonts.
