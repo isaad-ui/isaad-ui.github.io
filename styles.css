@@ -48,3 +48,12 @@ h2 em { font-style: normal; color: var(--blue); }
 .link span, .btn span { display: inline-block; transition: transform .2s; }
 .deco { position: absolute; fill: none; stroke: currentColor; stroke-width: 2; pointer-events: none; }
 .dots { --step: 14px; position: absolute; width: calc(var(--cols) * var(--step)); height: calc(var(--rows) * var(--step)); background: radial-gradient(circle at 1.6px 1.6px, currentColor 1.3px, transparent 1.9px) 0 0 / var(--step) var(--step); pointer-events: none; }
+
+@media (hover: hover) {
+  .btn--lime:hover { background: #fff; }
+  .btn--blue:hover { background: var(--blue-deep); }
+  .hero .btn--line:hover { background: #fff; color: var(--blue); }
+  .contact .btn--line:hover { background: var(--blue); color: #fff; }
+  .link:hover span, .btn:hover span { transform: translateX(4px); }
+  .nav a:hover, .footer nav a:hover, .resume:hover, .jobs a:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+}
